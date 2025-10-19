@@ -1,0 +1,2508 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#"
+     xml:base="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2"
+     xmlns:ns1="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2">
+        <owl:imports rdf:resource="http://www.ontologyportal.org/SUMO"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.adampease.org/OP/SUMO.owl#manner -->
+
+    <owl:ObjectProperty rdf:about="http://www.adampease.org/OP/SUMO.owl#manner">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#age -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#age"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#attribute -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#attribute"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#destination -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#destination"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#located -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#located"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#part -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#part"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#property -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#property"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#refers -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#refers"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#relatedEvent -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#relatedEvent"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#subclass -->
+
+    <owl:ObjectProperty rdf:about="http://www.ontologyportal.org/SUMO.owl#subclass"/>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICF"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICF"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#relatedEvent"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#barrierLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#barrierLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Barrier"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitationLevel"/>
+        <rdfs:comment>Given a barrier influencing factor, specifies the value of hindrance derived from the factor.
+It is used to assign the magnitude of hindrance given by a barrier factor.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#capacity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#capacity">
+        <rdfs:subPropertyOf rdf:resource="http://www.adampease.org/OP/SUMO.owl#manner"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#destination -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#destination">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#destination"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeSituation"/>
+        <rdfs:comment>Specifies that the goal of the execution of a qualified activity is to participate to a life situation.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitatedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitatedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influencedBy"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitates"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hindrancedBy"/>
+        <rdfs:comment>Specifies that an influencing factor has a positive influence over an influenceable health entity.
+It is a sub relation of influencedBy relation.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitates">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influences"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitationLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitationLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitator"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation"/>
+        <rdfs:comment>Given a facilitator influencing factor, specifies the value of facilitation derived from the factor.
+It is used to assign the magnitude of facilitation given by a facilitating  factor.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#factor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#factor">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+        <rdfs:comment>Specifies which is the contextual factor of an influencing factor.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityPrerequisite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityPrerequisite">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:comment>Specify the activities that the subject should be able to execute in order to perform an action.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasAge -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasAge">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#age"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSpecificCondition"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+        <rdfs:comment>Specifies the age of a human being.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasAreaOfInfluence -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasAreaOfInfluence">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasContextualFactorParameter"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#AreaOfInfluence"/>
+        <rdfs:comment>Specifies the extent of influence of an environmental factor.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasBodyFunctionPrerequisite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasBodyFunctionPrerequisite">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctions"/>
+        <rdfs:comment>Specifies the functioning capabilities that should be present in order to perform an action.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasBodyStructureInvolved -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasBodyStructureInvolved">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyStructures"/>
+        <rdfs:comment>Defines the body structure used to perform an activity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasClassificationProperty -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasClassificationProperty">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ClassificationProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasCode -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasCode">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#attribute"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTitle"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Code"/>
+        <rdfs:comment>Specifies a short sequence of characters that uniquely identify an ICF entity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasComplexity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasComplexity">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complexity"/>
+        <rdfs:comment>Specifies the degree of complexity of an activity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasContextualFactorParameter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasContextualFactorParameter">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactorParameter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasExclusionTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasExclusionTerm">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTerm"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:comment>Specifies ICF entities which, although the title might suggest that they have been classified here, they are in fact classified elsewhere.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasFullySpecifiedName -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasFullySpecifiedName">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#attribute"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTitle"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#FullySpecifiedName"/>
+        <rdfs:comment>Specifies a name, or label, that represents the ICF entity in a meaningful and unambiguous way.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasInclusionTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasInclusionTerm">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#attribute"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTerm"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InclusionTerm"/>
+        <rdfs:comment>Specifies a selected meaningful subset of terms that depict the content of the entity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasInfluencingManner -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasInfluencingManner">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluencingManner"/>
+        <rdfs:comment>Specifies the cause that produces the influence of an influencing factor.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasNarrowerTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasNarrowerTerm">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#attribute"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTerm"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#NarrowerTerm"/>
+        <rdfs:comment>Specifies a more specific condition than the ICF category that is not represented in an existing descendant of the ICF category.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasParent -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasParent">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#subclass"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasClassificationProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Parent"/>
+        <rdfs:comment>Identifies the higher level categories that cover the full range or scope of another category.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasParticipativeDegreeOfInvolvement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasParticipativeDegreeOfInvolvement">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeDegreeOfInvolvement"/>
+        <rdfs:comment>Specifies the degree of social involvement of an activity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasParticipativeFrequencyOfSocialInvolvement -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasParticipativeFrequencyOfSocialInvolvement">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement"/>
+        <rdfs:comment>Specifies how often the execution of an activity represents an involvement in life situation.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasProcessPhase -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasProcessPhase">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessPhase"/>
+        <rdfs:comment>Specifies the phase of a process.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasProductSpecialization -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasProductSpecialization">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasContextualFactorParameter"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProductSpecialization"/>
+        <rdfs:comment>Specifies if products used in everyday life are especially designed, or adapted, or not.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSex -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSex">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSpecificCondition"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sex"/>
+        <rdfs:comment>Specifies the sex of a human being.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSpecificCondition -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSpecificCondition">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#SpecificCondition"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSynonym -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasSynonym">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTerm"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Synonym"/>
+        <rdfs:comment>Specifies an alternative name for the same entity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTaskMultiplicity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTaskMultiplicity">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityAndParticipationParameter"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TaskMultiplicity"/>
+        <rdfs:comment>Specifies the multiplicity of a task.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTerm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTerm">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Term"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTitle -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTitle">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#attribute"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Title"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopology -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopology">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#located"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModelParameter"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Topology"/>
+        <rdfs:comment>Specifies the location in the human body related to a classification unit.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopologyLaterality -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopologyLaterality">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopology"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyLaterality"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopologyRegional -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopologyRegional">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopology"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopologyRelational -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopologyRelational">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasTopology"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasType">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#property"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasClassificationProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Type"/>
+        <rdfs:comment>Specifies the type of a classification unit.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hinders -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hinders">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influences"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hindrancedBy"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hindrancedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hindrancedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influencedBy"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <rdfs:comment>Specifies that an influencing factor has a negative influence over an influenceable health entity.
+It is a sub relation of influencedBy relation.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influencedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influencedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influences"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <rdfs:comment>Specifies that an influencing factor has an influence over an influenceable health entity.
+The nature of the influence, whether positive or negative, is a characteristic of the influencing factor individual.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influences -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influences">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influencesParticipation -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influencesParticipation">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#isInfluencedByActivity"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#isInfluencedByActivity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#isInfluencedByActivity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#partOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#partOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#part"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ontologyportal.org/SUMO.owl#Object"/>
+        <rdfs:range rdf:resource="http://www.ontologyportal.org/SUMO.owl#Object"/>
+        <rdfs:comment>Mereological relation. Specifies that a an object is part of another object.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#performance -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#performance">
+        <rdfs:subPropertyOf rdf:resource="http://www.adampease.org/OP/SUMO.owl#manner"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#represents -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#represents">
+        <rdfs:subPropertyOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#refers"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Human"/>
+        <rdfs:comment>Means that a thing in some way indicates, expresses, connotes, pictures, describes, etc. an entity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#requiresActivity -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#requiresActivity">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityPrerequisite"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#definition -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#definition"/>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasDetailedDefinition -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasDetailedDefinition">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#definition"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasShortDefinition -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasShortDefinition">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#definition"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Abstract -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Abstract"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#AnatomicalStructure -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#AnatomicalStructure"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Attribute -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#BiologicalAttribute -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#BiologicalAttribute"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Document -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Document"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Entity -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Entity"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Human -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Human"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#IntentionalProcess -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#IntentionalProcess"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Object -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Object"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Physical -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Physical"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Process -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Process"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Region -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Region"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#SexAttribute -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#SexAttribute"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#SubjectiveAssessmentAttribute -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#SubjectiveAssessmentAttribute"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#Taxonomy -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#Taxonomy"/>
+    
+
+
+    <!-- http://www.ontologyportal.org/SUMO.owl#TimeDuration -->
+
+    <owl:Class rdf:about="http://www.ontologyportal.org/SUMO.owl#TimeDuration"/>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAssessed -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAssessed">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityPrerequisite -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityPrerequisite">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasActivityPrerequisite"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+        <rdfs:comment>Activities that the subject should be able to perform in order to execute another activity.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#AreaOfInfluence -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#AreaOfInfluence">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Region"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactorParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Barrier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Barrier">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hinders"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Block -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Block">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctionPrerequisite -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctionPrerequisite">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctions"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasBodyFunctionPrerequisite"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctions"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Process"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctions -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctions">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Process"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthDomain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyStructureInvolved -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyStructureInvolved">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyStructures"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasBodyStructureInvolved"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyStructures -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyStructures">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#AnatomicalStructure"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthDomain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Category -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Category">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Chapter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Chapter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ClassificationProperty -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ClassificationProperty">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Taxonomy"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Code -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Code">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Title"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasCode"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Code"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A short sequence of characters that uniquely identify an ICF entity.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complexity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complexity">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#SubjectiveAssessmentAttribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Component -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Component">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Type"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactorParameter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactorParameter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Entity"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthDomain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#SubjectiveAssessmentAttribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Qualifiers"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#EnvironmentalFactors -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#EnvironmentalFactors">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Physical"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#PersonalFactors"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ExclusionTerm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ExclusionTerm">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Term"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasExclusionTerm"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Terms that are not comprised in the current classification unit.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Qualifiers"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitator">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#facilitates"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Influence that positively influences (facilitates) health states, influenceable components or activities.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#FullySpecifiedName -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#FullySpecifiedName">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Title"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#hasFullySpecifiedName"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#FullySpecifiedName"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A name, or label, that represents the ICF entity in a meaningful and unambiguous way.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthDomain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthDomain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Document"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Qualifiers"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Human -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Human">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Human"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICF -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICF">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Entity"/>
+        <rdfs:comment>The entire domain of the the International Classification of Functioning, Disability and Health.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFCategory">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Taxonomy"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Entity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#partOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICF"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InclusionTerm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InclusionTerm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Term"/>
+        <rdfs:comment>A selected meaningful subset of terms that depict the content of the entity.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#influences"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Influence exerted by a contextual factor over some influenceable health entities.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Component"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableHealthEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableHealthEntity">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluenceableComponent"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Entity"/>
+        <rdfs:comment>Class of the ICF entities for which it is possible to assess the influence of a contextual factor.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluencingFactor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluencingFactor">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#factor"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Influence"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Contextual factor that exerted some influence over an influenceable health entity</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluencingManner -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#InfluencingManner">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:comment>Possible reasons why a contextual factor is influencing the subject: presence, absence, accessibility, etc.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#TimeDuration"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#SpecificCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeSituation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeSituation">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Process"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#NarrowerTerm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#NarrowerTerm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Term"/>
+        <rdfs:comment>A more specific condition than the ICF category that is not represented in an existing descendant of the ICF category.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ObjectEnvironmentalFactors -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ObjectEnvironmentalFactors">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Object"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#EnvironmentalFactors"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Parent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Parent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ClassificationProperty"/>
+        <rdfs:comment>Parent classification units of the current classification unit.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeDegreeOfInvolvement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeDegreeOfInvolvement">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#SubjectiveAssessmentAttribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#SubjectiveAssessmentAttribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#PersonalFactors -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#PersonalFactors">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#BiologicalAttribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactors"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessEnvironmentalFactors -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessEnvironmentalFactors">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Process"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#EnvironmentalFactors"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessPhase -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessPhase">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProductSpecialization -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProductSpecialization">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ContextualFactorParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#IntentionalProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedBodyFunction -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedBodyFunction">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Process"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedBodyStructure -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedBodyStructure">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#AnatomicalStructure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedParticipativeActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedParticipativeActivity">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#QualifiedActivity"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#destination"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeSituation"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Qualifiers -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Qualifiers">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#partOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICF"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sex -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sex">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#SexAttribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#SpecificCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#SpecificCondition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#SpecificCondition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Synonym -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Synonym">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Term"/>
+        <rdfs:comment>An alternative name for the same entity.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TaskMultiplicity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TaskMultiplicity">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ActivityAndParticipationParameter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Term -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Term">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Abstract"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Title -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Title">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Attribute"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Topology -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Topology">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#Region"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ICFContentModel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyLaterality -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyLaterality">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Topology"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Topology"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Topology"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Type -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Type">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ClassificationProperty"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#IntentionalProcess"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthDomain"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation">
+        <rdfs:subClassOf rdf:resource="http://www.ontologyportal.org/SUMO.owl#IntentionalProcess"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation_attendance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation_attendance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation_involvement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation_involvement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Adapted -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Adapted">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProductSpecialization"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Always -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Always">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complete_difficulty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complete_difficulty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complete_facilitation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complete_facilitation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complete_hindrance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complete_hindrance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complex -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complex">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complexity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Female -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Female">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sex"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Male"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Going_around -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Going_around">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#NarrowerTerm"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#High_level -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#High_level">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeDegreeOfInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Indoor -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Indoor">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#AreaOfInfluence"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#John_Smith -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#John_Smith">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Human"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Lifting_light_small_objects -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Lifting_light_small_objects">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Low_level -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Low_level">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeDegreeOfInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Male -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Male">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sex"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Medium -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Medium">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complexity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Medium_level -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Medium_level">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeDegreeOfInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Mild_difficulty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Mild_difficulty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Mild_facilitation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Mild_facilitation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Mild_hindrance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Mild_hindrance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Moderate_difficulty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Moderate_difficulty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Moderate_facilitation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Moderate_facilitation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Moderate_hindrance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Moderate_hindrance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Multiple_task -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Multiple_task">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TaskMultiplicity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Never -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Never">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#No_difficulty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#No_difficulty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#No_facilitation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#No_facilitation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#No_hindrance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#No_hindrance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Not_adapted -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Not_adapted">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProductSpecialization"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Often -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Often">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Outdoor -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Outdoor">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#AreaOfInfluence"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Severe_difficulty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Severe_difficulty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Severe_hindrance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Severe_hindrance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Simple -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Simple">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complexity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Single_task -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Single_task">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TaskMultiplicity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Some_difficulty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Some_difficulty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Difficulty"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Some_facilitation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Some_facilitation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Some_hindrance -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Some_hindrance">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Hindrance"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sometimes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sometimes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Substantial_facilitation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Substantial_facilitation">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Facilitation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Usually -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Usually">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ParticipativeFrequencyOfSocialInvolvement"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.0_Initiating -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.0_Initiating">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessPhase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.1_Maintaining -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.1_Maintaining">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessPhase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.2_Discontinuing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.2_Discontinuing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#ProcessPhase"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK06_Caudal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK06_Caudal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK09_Lateral -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK09_Lateral">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK0P_Infratentorial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK0P_Infratentorial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK16_Deep -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK16_Deep">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK18_Supratentorial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK18_Supratentorial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2H_External -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2H_External">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2J_Cranial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2J_Cranial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Y_Contralateral -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Y_Contralateral">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Z_Ipsilateral -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Z_Ipsilateral">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK49_Internal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK49_Internal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK4M_Ventral -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK4M_Ventral">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK62_Brachial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK62_Brachial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRegional"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6C_Distal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6C_Distal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6J_Proximal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6J_Proximal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK70_Unilateral -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK70_Unilateral">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyLaterality"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7F_Superficial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7F_Superficial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7V_Anterior -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7V_Anterior">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK87_Dorsal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK87_Dorsal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8G_Left -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8G_Left">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyLaterality"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8L_Posterior -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8L_Posterior">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9H_Medial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9H_Medial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyRelational"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9J_Bilateral -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9J_Bilateral">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyLaterality"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9K_Right -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9K_Right">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#TopologyLaterality"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT13_Late_Geriatric -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT13_Late_Geriatric">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT15_Young_Adult -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT15_Young_Adult">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT16_Neonatal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT16_Neonatal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT19_Early_Geriatric -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT19_Early_Geriatric">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT2C_Infancy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT2C_Infancy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT30_Late_Neonatal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT30_Late_Neonatal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT3N_Perinatal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT3N_Perinatal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4T_Middle_Adolescence -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4T_Middle_Adolescence">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4X_Child_under_5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4X_Child_under_5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT50_Child_over_5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT50_Child_over_5">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6P_Early_Neonatal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6P_Early_Neonatal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6S_Adult -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6S_Adult">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7M_Adolescent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7M_Adolescent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7Q_Early_Adolescence -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7Q_Early_Adolescence">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9V_Middle_Childhood -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9V_Middle_Childhood">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9X_Late_Adolescence -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9X_Late_Adolescence">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#LifeCycleAge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity">
+        <influences rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#participation">
+        <influences rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#John_Smith&apos;s_state_2017_nov_23 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#John_Smith&apos;s_state_2017_nov_23">
+        <rdf:type rdf:resource="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#HealthState"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity">
+        <rdfs:comment>Specifies the activity of a qualified activity.</rdfs:comment>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Block"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Category"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Chapter"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Component"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyFunctions"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#BodyStructures"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#activity"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Adapted"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Always"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Complex"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Female"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#High_level"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Indoor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Low_level"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Male"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Medium"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Medium_level"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Multiple_task"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Never"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Not_adapted"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Often"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Outdoor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Simple"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Single_task"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Sometimes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Usually"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.0_Initiating"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.1_Maintaining"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XB01.2_Discontinuing"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK06_Caudal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK09_Lateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK0P_Infratentorial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK16_Deep"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK18_Supratentorial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2H_External"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2J_Cranial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Y_Contralateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Z_Ipsilateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK49_Internal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK4M_Ventral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK62_Brachial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6C_Distal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6J_Proximal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK70_Unilateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7F_Superficial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7V_Anterior"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK87_Dorsal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8G_Left"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8L_Posterior"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9H_Medial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9J_Bilateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9K_Right"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT13_Late_Geriatric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT15_Young_Adult"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT16_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT19_Early_Geriatric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT2C_Infancy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT30_Late_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT3N_Perinatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4T_Middle_Adolescence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4X_Child_under_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT50_Child_over_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6P_Early_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6S_Adult"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7M_Adolescent"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7Q_Early_Adolescence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9V_Middle_Childhood"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9X_Late_Adolescence"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Female"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Male"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK06_Caudal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK09_Lateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK0P_Infratentorial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK16_Deep"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK18_Supratentorial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2H_External"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK2J_Cranial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Y_Contralateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK3Z_Ipsilateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK49_Internal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK4M_Ventral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK62_Brachial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6C_Distal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK6J_Proximal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK70_Unilateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7F_Superficial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK7V_Anterior"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK87_Dorsal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8G_Left"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK8L_Posterior"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9H_Medial"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9J_Bilateral"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XK9K_Right"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT13_Late_Geriatric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT15_Young_Adult"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT16_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT19_Early_Geriatric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT2C_Infancy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT30_Late_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT3N_Perinatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4T_Middle_Adolescence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4X_Child_under_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT50_Child_over_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6P_Early_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6S_Adult"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7M_Adolescent"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7Q_Early_Adolescence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9V_Middle_Childhood"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9X_Late_Adolescence"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Female"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Male"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT13_Late_Geriatric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT15_Young_Adult"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT16_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT19_Early_Geriatric"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT2C_Infancy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT30_Late_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT3N_Perinatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4T_Middle_Adolescence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4X_Child_under_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT50_Child_over_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6P_Early_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6S_Adult"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7M_Adolescent"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7Q_Early_Adolescence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9V_Middle_Childhood"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9X_Late_Adolescence"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Female"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#Male"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT16_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT2C_Infancy"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT30_Late_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT3N_Perinatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT4X_Child_under_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT50_Child_over_5"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT6P_Early_Neonatal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT7Q_Early_Adolescence"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/enzo/ontologies/2018/0/ICF2#XT9V_Middle_Childhood"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
